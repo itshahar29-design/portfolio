@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravshanbek Karimov — Developer &amp; AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Ravshanbek Karimov — 11th-grade student at School No. 65 in Xatirchi, Navoiy, building web apps, Telegram bots, and local AI video pipelines." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#060b19',
+              900: '#0b132b',
+              800: '#131f42',
+              700: '#1c2d5a'
+            },
+            gold: {
+              300: '#fde68a',
+              400: '#f5c542',
+              500: '#d4af37',
+              600: '#b59024'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+    body {
+      background-color: #060b19;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .navy-card {
+      background: rgba(11, 19, 43, 0.85);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      backdrop-filter: blur(10px);
+    }
+    .navy-card:hover {
+      border-color: rgba(245, 197, 66, 0.5);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500/30 selection:text-gold-300">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-gold-500/20 bg-navy-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#hero" class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 items-center justify-center rounded-lg border border-gold-500/50 bg-navy-900 text-gold-400 font-mono text-sm font-bold">
+          RK
+        </div>
+        <span class="text-sm font-semibold text-white tracking-tight">Ravshanbek Karimov</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#achievements" class="hover:text-gold-400 transition">Achievements</a>
+        <a href="#about" class="hover:text-gold-400 transition">About</a>
+        <a href="#projects" class="hover:text-gold-400 transition">Projects</a>
+        <a href="#skills" class="hover:text-gold-400 transition">Skills</a>
+        <a href="#contact" class="hover:text-gold-400 transition">Contact</a>
+      </nav>
+
+      <button id="mobileMenuBtn" type="button" aria-label="Open menu"
+        class="md:hidden rounded-lg border border-gold-500/30 bg-navy-900 p-2 text-gold-400">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-gold-500/20 bg-navy-950 px-4 py-3 space-y-2 text-sm">
+      <a href="#achievements" class="block py-1.5 text-slate-300 hover:text-gold-400">Achievements</a>
+      <a href="#about" class="block py-1.5 text-slate-300 hover:text-gold-400">About</a>
+      <a href="#projects" class="block py-1.5 text-slate-300 hover:text-gold-400">Projects</a>
+      <a href="#skills" class="block py-1.5 text-slate-300 hover:text-gold-400">Skills</a>
+      <a href="#contact" class="block py-1.5 text-slate-300 hover:text-gold-400">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section id="hero" class="border-b border-gold-500/15 bg-gradient-to-b from-navy-900/60 to-navy-950 py-16 sm:py-24">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-6">
+        <div class="inline-flex items-center gap-2 rounded-full border border-gold-500/35 bg-gold-500/10 px-3.5 py-1 text-xs font-mono text-gold-300">
+          Xatirchi, Navoiy • School No. 65 • 11th Grade
+        </div>
+
+        <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
+          Ravshanbek Karimov
+        </h1>
+
+        <p class="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          11th-grade student from Xatirchi, Navoiy, building practical web applications, Telegram bots, and AI-driven workflows with a focus on Artificial Intelligence engineering.
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="https://github.com/itshahar29-design" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-lg bg-gold-500 px-5 py-2.5 text-sm font-semibold text-navy-950 shadow-lg shadow-gold-500/15 hover:bg-gold-400 transition">
+            GitHub
+          </a>
+          <a href="https://t.me/Nakama_02" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-lg border border-gold-500/40 bg-navy-900 px-5 py-2.5 text-sm font-semibold text-gold-300 hover:border-gold-400 hover:text-white transition">
+            Telegram (@Nakama_02)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ACHIEVEMENTS -->
+    <section id="achievements" class="border-b border-gold-500/15 py-14 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-6">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-gold-400">Recognition</span>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Achievements</h2>
+        </div>
+
+        <div class="navy-card rounded-2xl p-6 sm:p-8 grid gap-6 md:grid-cols-12 md:items-center">
+          <div class="md:col-span-7 space-y-3">
+            <div class="inline-block rounded-md border border-gold-500/40 bg-gold-500/10 px-2.5 py-1 text-xs font-mono text-gold-300">
+              2nd Place • Navoiy Region
+            </div>
+            <h3 class="text-xl font-bold text-white">
+              Five Initiatives Olympiad — Modern Professions Competition
+            </h3>
+            <p class="text-sm leading-relaxed text-slate-300">
+              Awarded 2nd Place in the Navoiy Region in the <strong class="text-gold-300">Best Website</strong> category (<span class="italic">Besh tashabbus olimpiadasi, Zamonaviy kasblar tanlovi, Eng yaxshi veb-sayt yo‘nalishi</span>).
+            </p>
+            <p class="text-sm text-slate-400">
+              Recognized with an official Diploma and a television prize.
+            </p>
+          </div>
+          <div class="md:col-span-5">
+            <img src="diplom.jpg" alt="Diploma from Five Initiatives Olympiad - 2nd Place in Navoiy Region"
+              class="w-full rounded-xl border border-gold-500/30 object-cover shadow-lg" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME -->
+    <section id="about" class="border-b border-gold-500/15 bg-navy-900/30 py-14 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-wider text-gold-400">Profile</span>
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">About Me</h2>
+        <p class="max-w-3xl text-base leading-relaxed text-slate-300">
+          I am an 11th-grade student at School No. 65 in Xatirchi, Navoiy, passionate about software development and Artificial Intelligence. I enjoy turning real-world problems into working tools—from school attendance systems to study workflows and local AI video pipelines.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="border-b border-gold-500/15 py-14 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-8">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-gold-400">Work</span>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Projects</h2>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-3">
+          <!-- EduMemory -->
+          <div class="navy-card rounded-2xl p-6 flex flex-col justify-between space-y-4 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-bold text-white">EduMemory</h3>
+                <span class="rounded-full border border-gold-500/40 bg-gold-500/10 px-2.5 py-0.5 text-[11px] font-mono text-gold-300">Active</span>
+              </div>
+              <p class="text-sm leading-relaxed text-slate-300">
+                A Telegram bot and web application built for school attendance management.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">JavaScript</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">Supabase</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">Render</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">Telegram Bot API</span>
+            </div>
+          </div>
+
+          <!-- MnemoniX IELTS Studio -->
+          <div class="navy-card rounded-2xl p-6 flex flex-col justify-between space-y-4 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-bold text-white">MnemoniX IELTS Studio</h3>
+                <span class="rounded-full border border-slate-600 bg-navy-800 px-2.5 py-0.5 text-[11px] font-mono text-slate-300">In Progress</span>
+              </div>
+              <p class="text-sm leading-relaxed text-slate-300">
+                A structured IELTS preparation and vocabulary study workflow application.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">HTML / CSS</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">JavaScript</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">AI Workflows</span>
+            </div>
+          </div>
+
+          <!-- Local AI Video Pipeline -->
+          <div class="navy-card rounded-2xl p-6 flex flex-col justify-between space-y-4 transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-lg font-bold text-white">Local AI Video Pipeline</h3>
+                <span class="rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-0.5 text-[11px] font-mono text-amber-300">Experimental</span>
+              </div>
+              <p class="text-sm leading-relaxed text-slate-300">
+                Local AI video generation and pipeline experimentation.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">ComfyUI</span>
+              <span class="rounded border border-navy-700 bg-navy-950 px-2 py-0.5 text-xs font-mono text-gold-300">LTX-2.5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS (Used in Projects) -->
+    <section id="skills" class="border-b border-gold-500/15 bg-navy-900/30 py-14 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-6">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-gold-400">Stack</span>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Skills</h2>
+          <p class="mt-1 text-sm text-slate-400">Technologies directly used across my projects.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5">
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">JavaScript</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">HTML &amp; CSS</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">Tailwind CSS</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">Supabase</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">Render</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">Telegram Bot API</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">ComfyUI</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">LTX-2.5</span>
+          <span class="navy-card rounded-lg px-3.5 py-2 text-sm font-mono text-gold-300">AI Workflows</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="py-14 sm:py-20">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 space-y-6">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-wider text-gold-400">Connect</span>
+          <h2 class="mt-1 text-2xl font-bold text-white sm:text-3xl">Contact</h2>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <a href="https://t.me/Nakama_02" target="_blank" rel="noopener noreferrer"
+            class="navy-card rounded-xl p-5 block transition">
+            <div class="text-xs font-mono text-gold-400">Telegram</div>
+            <div class="mt-1 text-sm font-semibold text-white">@Nakama_02</div>
+          </a>
+
+          <a href="https://github.com/itshahar29-design" target="_blank" rel="noopener noreferrer"
+            class="navy-card rounded-xl p-5 block transition">
+            <div class="text-xs font-mono text-gold-400">GitHub</div>
+            <div class="mt-1 text-sm font-semibold text-white">itshahar29-design</div>
+          </a>
+
+          <a href="mailto:karimovravshanbek0424@gmail.com"
+            class="navy-card rounded-xl p-5 block transition">
+            <div class="text-xs font-mono text-gold-400">Email</div>
+            <div class="mt-1 text-sm font-semibold text-white break-all">karimovravshanbek0424@gmail.com</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gold-500/15 py-6 text-center text-xs font-mono text-slate-500">
+    © 2026 Ravshanbek Karimov
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>
